@@ -603,8 +603,8 @@
           <button class="os-btn" data-os="win" title="Windows 快捷鍵"><svg width="14" height="14" viewBox="0 0 88 88" fill="currentColor"><path d="M0 12.402l35.687-4.86.016 34.423-35.67.203zm35.67 33.529l.028 34.453L.028 71.48l-.026-25.55zm4.326-39.025L87.314 0v41.527l-47.318.376zm47.329 39.349l-.011 41.34-47.318-6.678-.066-34.739z"/></svg></button>
         </div>
         <div class="header-meta">
-          <span class="version-info">Claude Code v2.1.335</span>
-          <span class="last-updated">更新日期：2026 年 12 月 4 日</span>
+          <span class="version-info">Claude Code v2.1.337</span>
+          <span class="last-updated">更新日期：2026 年 12 月 7 日</span>
         </div>
       </div>
     </header>
@@ -613,11 +613,11 @@
     <div class="changelog">
       <div class="changelog-header"><a href="https://code.claude.com/docs/en/changelog" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dashed #92400E;">📋 近期更新</a> <span class="changelog-dismiss" onclick="event.stopPropagation(); this.closest('.changelog').remove()">✕</span></div>
       <ul class="changelog-list">
-        <li><code>claude mcp add --web</code> 可將遠端 MCP 伺服器註冊為 claude.ai 連接器（付費方案）(v2.1.335)</li>
-        <li>新增 <code>Interrupt</code> hook：回合被中斷時觸發；Linux 新增 <code>/desktop</code> 與 <code>claude --desktop</code> (v2.1.335)</li>
-        <li><code>/model</code>、<code>/effort</code>、<code>/mcp</code> 等更多斜線指令支援 Tab 補全 (v2.1.335)</li>
-        <li>1M context 模型的自動壓縮預設門檻改為約 400K tokens，逐步推出中 (v2.1.334)</li>
-        <li>排程任務可只執行一次或依 cron 排程；雲端 session 在 Rewind 前會先要求確認 (v2.1.334)</li>
+        <li>終端機新增 <code>/plugin install &lt;git 位址&gt;</code>：貼上 <code>git@</code>、<code>https://</code> 或 <code>owner/repo</code> 位址即可安裝外掛並立刻使用 (v2.1.337)</li>
+        <li>Desktop、雲端與 Remote Control session 中，執行中的 skill 可「Run in background」；frontmatter 設 <code>background: false</code> 則留在對話中（第三方供應商除外）(v2.1.337)</li>
+        <li><code>allowedMcpServers</code> 不再擋住 Claude Code 內建的 Artifacts 伺服器；<code>deniedMcpServers</code> 與組織的 Artifacts 設定仍有效 (v2.1.337)</li>
+        <li>啟動時 <code>--add-dir</code> 信任提示回答 No，多數情況改為不含該目錄繼續啟動、不再直接結束；按 Esc 仍會結束 (v2.1.336)</li>
+        <li><code>/help</code> 的指令清單新增搜尋功能 (v2.1.336)</li>
       </ul>
       <a class="changelog-more" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">看完整更新紀錄 →</a>
     </div>
@@ -967,7 +967,7 @@
           <div class="row"><span class="key">CLAUDE_CODE_NO_FLICKER</span> <span class="desc">設 <code>1</code> 改用全螢幕渲染，減少畫面閃爍</span></div>
           <div class="row"><span class="key">CLAUDE_CODE_SAFE_MODE</span> <span class="desc">設定壞掉時排查用：不載入 CLAUDE.md、Skills、Hooks、MCP 等客製化（同 <code>--safe-mode</code>）</span></div>
           <details class="more">
-            <summary>模型與 API 進階（19）</summary>
+            <summary>模型與 API 進階（21）</summary>
             <div class="row"><span class="key">ANTHROPIC_DEFAULT_MODEL</span> <span class="desc">新 Session 的起始模型（<code>/model</code> 的選擇仍可覆寫）<span class="badge-new" data-added="2026-08-19">NEW</span></span></div>
             <div class="row"><span class="key">ANTHROPIC_BASE_URL</span> <span class="desc">Proxy／Gateway 端點覆寫</span></div>
             <div class="row"><span class="key">ANTHROPIC_BETAS</span> <span class="desc">額外的 beta header（逗號分隔）</span></div>
@@ -979,6 +979,8 @@
             <div class="row"><span class="key">CLAUDE_CODE_FORK_SUBAGENT</span> <span class="desc">在外部建置上啟用分叉子 Agent（=1）<span class="badge-new" data-added="2026-04-22">NEW</span></span></div>
             <div class="row"><span class="key">ANTHROPIC_CUSTOM_MODEL_OPTION</span> <span class="desc">自訂 /model 選項</span></div>
             <div class="row"><span class="key">CLAUDE_STREAM_IDLE_TIMEOUT_MS</span> <span class="desc">串流逾時看門狗（預設 90s）</span></div>
+            <div class="row"><span class="key">BASH_DEFAULT_BACKGROUND_TIMEOUT_MS</span> <span class="desc">拉長 Agent SDK 與雲端 session 中背景 shell 指令的預設時間上限（ms），不影響前景逾時<span class="badge-new" data-added="2026-12-03">NEW</span></span></div>
+            <div class="row"><span class="key">CLAUDE_CODE_WEBFETCH_SILENCE_MS</span> <span class="desc">WebFetch 無資料逾時（預設 30000ms，原本需一分鐘以上；設 <code>0</code> 關閉）<span class="badge-new" data-added="2026-12-03">NEW</span></span></div>
             <div class="row"><span class="key">CLAUDE_CODE_MAX_OUTPUT_TOKENS</span> <span class="desc">預設 32K</span></div>
             <div class="row"><span class="key">CLAUDE_CODE_ENABLE_TODO_TOOLS</span> <span class="desc">設為 <code>1</code> 在 Opus 4.8、Sonnet 5、Fable 5 及更新模型上重新啟用任務追蹤工具（<code>TaskCreate</code>/<code>Get</code>/<code>Update</code>/<code>List</code>、<code>TodoWrite</code>）<span class="badge-new" data-added="2026-08-14">NEW</span></span></div>
             <div class="row"><span class="key">CLAUDE_CODE_SUBAGENT_MODEL_FORCE</span> <span class="desc">設為 <code>1</code> 將同一模型強制套用到每個子 Agent<span class="badge-new" data-added="2026-09-02">NEW</span></span></div>

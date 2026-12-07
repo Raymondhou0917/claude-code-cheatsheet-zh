@@ -731,8 +731,8 @@
           <button class="os-btn" data-os="win" title="Windows shortcuts"><svg width="14" height="14" viewBox="0 0 88 88" fill="currentColor"><path d="M0 12.402l35.687-4.86.016 34.423-35.67.203zm35.67 33.529l.028 34.453L.028 71.48l-.026-25.55zm4.326-39.025L87.314 0v41.527l-47.318.376zm47.329 39.349l-.011 41.34-47.318-6.678-.066-34.739z"/></svg></button>
         </div>
         <div class="header-meta">
-          <span class="version-info">Claude Code v2.1.335</span>
-          <span class="last-updated">Last updated: November 30, 2026</span>
+          <span class="version-info">Claude Code v2.1.337</span>
+          <span class="last-updated">Last updated: December 5, 2026</span>
         </div>
       </div>
     </header>
@@ -741,12 +741,12 @@
     <div class="changelog">
       <div class="changelog-header"><a href="https://code.claude.com/docs/en/changelog" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dashed #92400E;">📋 Recent Changes</a> <span class="changelog-dismiss" onclick="event.stopPropagation(); this.closest('.changelog').remove()">✕</span></div>
       <ul class="changelog-list">
-        <li><code>claude mcp add --web</code> registers a remote MCP server as a claude.ai connector (paid plans) (v2.1.335)</li>
-        <li><code>Interrupt</code> hook fires when a turn is interrupted; Linux gains <code>/desktop</code> and <code>claude --desktop</code> (v2.1.335)</li>
-        <li>Tab completion for <code>/model</code>, <code>/effort</code>, <code>/mcp</code>, and more slash commands (v2.1.335)</li>
-        <li>Auto-compact default is now ~400K tokens for 1M-context models — rolling out gradually (v2.1.334)</li>
-        <li>Scheduled tasks can run once or on a cron schedule; cloud sessions ask for confirmation before Rewind (v2.1.334)</li>
-        <li>VS Code: Mermaid diagram rendering, "Review Session Changes" command, and "Needs input" session label (v2.1.334)</li>
+        <li><code>/plugin install &lt;git-addr&gt;</code> installs a plugin from the terminal; accepts <code>git@</code>, <code>https://</code>, or <code>owner/repo</code> (v2.1.337)</li>
+        <li>Background skills: skills run in background by default; set <code>background: false</code> in frontmatter to keep in conversation (v2.1.337)</li>
+        <li><code>allowedMcpServers</code> no longer blocks Claude Code's own built-in Artifacts server (v2.1.337)</li>
+        <li><code>--add-dir</code> trust prompt: answering No now starts session without that directory instead of exiting (v2.1.336)</li>
+        <li><code>/help</code> has search across command lists; <code>/model</code> no longer shows retired models (v2.1.336)</li>
+        <li>WebFetch gives up after 30s of silence; set <code>CLAUDE_CODE_WEBFETCH_SILENCE_MS=0</code> to disable (v2.1.336)</li>
       </ul>
     </div>
 
@@ -997,10 +997,10 @@
           <div class="row"><span class="key">CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL</span> <span class="desc">Run all workflow agents on one model<span class="badge-new" data-added="2026-10-10">NEW</span></span></div>
           <div class="row"><span class="key">CLAUDE_CODE_SUBAGENT_EFFORT</span> <span class="desc">Default effort level for subagents<span class="badge-new" data-added="2026-10-31">NEW</span></span></div>
           <div class="row"><span class="key">CLAUDE_CODE_AUTO_MODE_MODEL</span> <span class="desc">Model for auto mode classifier (client-side)<span class="badge-new" data-added="2026-10-17">NEW</span></span></div>
-          <div class="row"><span class="key">CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE</span> <span class="desc">Auto-upgrade via Homebrew/WinGet<span class="badge-new" data-added="2026-05-06">NEW</span></span></div>
-          <div class="row"><span class="key">CLAUDE_AX_SCREEN_READER</span> <span class="desc">Screen reader mode (=1)<span class="badge-new" data-added="2026-07-14">NEW</span></span></div>
           <div class="row"><span class="key">CLAUDE_CODE_DISABLE_WEB_FETCH</span> <span class="desc">Disable the WebFetch tool (=1)<span class="badge-new" data-added="2026-09-29">NEW</span></span></div>
           <div class="row"><span class="key">CLAUDE_CODE_DISABLE_MCP_TASKS</span> <span class="desc">Turn off MCP task backgrounding — tool calls wait in-band instead (=1)<span class="badge-new" data-added="2026-11-07">NEW</span></span></div>
+          <div class="row"><span class="key">BASH_DEFAULT_BACKGROUND_TIMEOUT_MS</span> <span class="desc">Background shell cmd timeout in Agent SDK/cloud sessions (ms)<span class="badge-new" data-added="2026-12-03">NEW</span></span></div>
+          <div class="row"><span class="key">CLAUDE_CODE_WEBFETCH_SILENCE_MS</span> <span class="desc">WebFetch silence timeout (default 30 000 ms; 0=off)<span class="badge-new" data-added="2026-12-03">NEW</span></span></div>
         </div>
       </section>
       </div><!-- end workflows-config wrapper -->
