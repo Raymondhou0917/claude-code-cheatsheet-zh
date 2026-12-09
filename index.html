@@ -603,8 +603,8 @@
           <button class="os-btn" data-os="win" title="Windows 快捷鍵"><svg width="14" height="14" viewBox="0 0 88 88" fill="currentColor"><path d="M0 12.402l35.687-4.86.016 34.423-35.67.203zm35.67 33.529l.028 34.453L.028 71.48l-.026-25.55zm4.326-39.025L87.314 0v41.527l-47.318.376zm47.329 39.349l-.011 41.34-47.318-6.678-.066-34.739z"/></svg></button>
         </div>
         <div class="header-meta">
-          <span class="version-info">Claude Code v2.1.337</span>
-          <span class="last-updated">更新日期：2026 年 12 月 7 日</span>
+          <span class="version-info">Claude Code v2.1.339</span>
+          <span class="last-updated">更新日期：2026 年 12 月 9 日</span>
         </div>
       </div>
     </header>
@@ -613,11 +613,11 @@
     <div class="changelog">
       <div class="changelog-header"><a href="https://code.claude.com/docs/en/changelog" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dashed #92400E;">📋 近期更新</a> <span class="changelog-dismiss" onclick="event.stopPropagation(); this.closest('.changelog').remove()">✕</span></div>
       <ul class="changelog-list">
+        <li>Code Mode（web session）新增 Remote Control、<code>/background</code> 與 <code>/fork</code> (v2.1.339)</li>
+        <li>Remote Control 預設改為先在終端機詢問才開啟；要恢復舊行為，請從設定檔移除 <code>disableRemoteControl: true</code> (v2.1.339)</li>
+        <li>已開啟的 session 會自動載入新安裝的外掛，不必再等或手動執行 <code>/reload-plugins</code> (v2.1.339)</li>
         <li>終端機新增 <code>/plugin install &lt;git 位址&gt;</code>：貼上 <code>git@</code>、<code>https://</code> 或 <code>owner/repo</code> 位址即可安裝外掛並立刻使用 (v2.1.337)</li>
         <li>Desktop、雲端與 Remote Control session 中，執行中的 skill 可「Run in background」；frontmatter 設 <code>background: false</code> 則留在對話中（第三方供應商除外）(v2.1.337)</li>
-        <li><code>allowedMcpServers</code> 不再擋住 Claude Code 內建的 Artifacts 伺服器；<code>deniedMcpServers</code> 與組織的 Artifacts 設定仍有效 (v2.1.337)</li>
-        <li>啟動時 <code>--add-dir</code> 信任提示回答 No，多數情況改為不含該目錄繼續啟動、不再直接結束；按 Esc 仍會結束 (v2.1.336)</li>
-        <li><code>/help</code> 的指令清單新增搜尋功能 (v2.1.336)</li>
       </ul>
       <a class="changelog-more" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">看完整更新紀錄 →</a>
     </div>
