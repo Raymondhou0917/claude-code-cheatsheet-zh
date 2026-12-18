@@ -603,8 +603,8 @@
           <button class="os-btn" data-os="win" title="Windows 快捷鍵"><svg width="14" height="14" viewBox="0 0 88 88" fill="currentColor"><path d="M0 12.402l35.687-4.86.016 34.423-35.67.203zm35.67 33.529l.028 34.453L.028 71.48l-.026-25.55zm4.326-39.025L87.314 0v41.527l-47.318.376zm47.329 39.349l-.011 41.34-47.318-6.678-.066-34.739z"/></svg></button>
         </div>
         <div class="header-meta">
-          <span class="version-info">Claude Code v2.1.347</span>
-          <span class="last-updated">更新日期：2026 年 12 月 16 日</span>
+          <span class="version-info">Claude Code v2.1.351</span>
+          <span class="last-updated">更新日期：2026 年 12 月 18 日</span>
         </div>
       </div>
     </header>
@@ -613,11 +613,11 @@
     <div class="changelog">
       <div class="changelog-header"><a href="https://code.claude.com/docs/en/changelog" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dashed #92400E;">📋 近期更新</a> <span class="changelog-dismiss" onclick="event.stopPropagation(); this.closest('.changelog').remove()">✕</span></div>
       <ul class="changelog-list">
-        <li>破壞性變更：設定 <code>CLAUDE_CONFIG_DIR</code> 後，<code>~/.claude</code> 的指示不再載入；要恢復請在該設定目錄的 CLAUDE.md 加入 <code>@~/.claude/CLAUDE.md</code> (v2.1.347)</li>
-        <li>破壞性變更：<code>Bash(rm *)</code> 這類 Bash 允許規則，不再涵蓋透過 <code>xargs</code> 執行的指令 (v2.1.347)</li>
-        <li>新增 <code>/desktop</code> 指令與 <code>claude --desktop</code> 旗標，API key 與 Console 帳號也能用 (v2.1.347)</li>
-        <li>破壞性變更（Linux）：沙盒現在一律使用系統的 <code>bwrap</code>／<code>socat</code>，即使 PATH 上有其他版本也一樣；要指定其他版本請用 <code>sandbox.bwrapPath</code>／<code>sandbox.socatPath</code> (v2.1.346)</li>
-        <li>新增 <code>sandbox.allowNewRepositories</code>（macOS）：沙盒內的指令現在可以在你的專案裡 clone 或建立 git repo (v2.1.346)</li>
+        <li>選用 beta：可訂閱 MCP 伺服器的事件（Pro、Max、Ultra） (v2.1.349)</li>
+        <li>內建外掛 Claude Platform：在互動式終端機工作階段中搜尋 Claude API 文件（Pro、Max、Ultra） (v2.1.349)</li>
+        <li>預設同時執行的 subagent 上限從 20 提高到 64（記憶體 4 GB 以下為 32）；要調整請設 <code>CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS</code> (v2.1.349)</li>
+        <li>破壞性變更：<code>MEMORY.md</code> 不再被當成必須嚴格遵守的指示，硬性規則請改放 <code>CLAUDE.md</code> (v2.1.348)</li>
+        <li><code>claude -p</code> 在 Claude 方案的對話要改用 Console API key 接續前會先停下來；要繼續請加 <code>--fork-session</code> 或 <code>--allow-account-switch</code> (v2.1.348)</li>
       </ul>
       <a class="changelog-more" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">看完整更新紀錄 →</a>
     </div>

@@ -731,8 +731,8 @@
           <button class="os-btn" data-os="win" title="Windows shortcuts"><svg width="14" height="14" viewBox="0 0 88 88" fill="currentColor"><path d="M0 12.402l35.687-4.86.016 34.423-35.67.203zm35.67 33.529l.028 34.453L.028 71.48l-.026-25.55zm4.326-39.025L87.314 0v41.527l-47.318.376zm47.329 39.349l-.011 41.34-47.318-6.678-.066-34.739z"/></svg></button>
         </div>
         <div class="header-meta">
-          <span class="version-info">Claude Code v2.1.347</span>
-          <span class="last-updated">Last updated: December 14, 2026</span>
+          <span class="version-info">Claude Code v2.1.351</span>
+          <span class="last-updated">Last updated: December 15, 2026</span>
         </div>
       </div>
     </header>
@@ -741,12 +741,12 @@
     <div class="changelog">
       <div class="changelog-header"><a href="https://code.claude.com/docs/en/changelog" target="_blank" style="color: inherit; text-decoration: none; border-bottom: 1px dashed #92400E;">📋 Recent Changes</a> <span class="changelog-dismiss" onclick="event.stopPropagation(); this.closest('.changelog').remove()">✕</span></div>
       <ul class="changelog-list">
-        <li>Breaking: <code>CLAUDE_CONFIG_DIR</code> set → <code>~/.claude</code> instructions no longer load; add <code>@~/.claude/CLAUDE.md</code> to your config's CLAUDE.md to restore them (v2.1.347)</li>
-        <li>Breaking: Bash allow rules like <code>Bash(rm *)</code> no longer cover commands run through <code>xargs</code> (v2.1.347)</li>
-        <li><code>/desktop</code> command and <code>claude --desktop</code> flag added for API key and Console users (v2.1.347)</li>
-        <li>Breaking (Linux): sandbox now uses system <code>bwrap</code>/<code>socat</code> even when other versions come first on PATH; use <code>sandbox.bwrapPath</code>/<code>sandbox.socatPath</code> to select others (v2.1.346)</li>
-        <li><code>sandbox.allowNewRepositories</code> (macOS): sandboxed commands can now clone or create git repos inside your project (v2.1.346)</li>
-        <li>Auto mode now checks Claude's edits to scripts run by <code>PreToolUse</code>/<code>PermissionRequest</code> hooks (v2.1.346)</li>
+        <li>Opt-in beta: subscribe to events from MCP servers (Pro, Max, Ultra) (v2.1.349)</li>
+        <li>Claude Platform built-in plugin: search Claude API docs in interactive terminal sessions (Pro, Max, Ultra) (v2.1.349)</li>
+        <li>Default concurrent subagent limit raised from 20 to 64 (32 on ≤4 GB memory); <code>CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS</code> to override (v2.1.349)</li>
+        <li>Breaking: <code>MEMORY.md</code> no longer treated as strict instructions — move hard rules to <code>CLAUDE.md</code> (v2.1.348)</li>
+        <li>New flags <code>--fork-session</code> / <code>--allow-account-switch</code> for <code>claude -p</code>: session continues across Console API key changes (v2.1.348)</li>
+        <li>Fix: HTTP MCP server tools restored after network interruption (regression from v2.1.347); <code>CLAUDE_CODE_MAX_TOOL_USE_CONCURRENCY</code> now enforced (v2.1.348)</li>
       </ul>
     </div>
 
